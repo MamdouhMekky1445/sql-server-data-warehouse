@@ -33,7 +33,7 @@ flowchart LR
 
 | Part | Status |
 |------|--------|
-| 1. Setup and ETL concepts | In progress |
+| 1. Setup and ETL concepts | Done (Dec 2026) |
 | 2. Data architecture | Not started |
 | 3. Database and schemas | Not started |
 | 4. Bronze layer | Not started |
